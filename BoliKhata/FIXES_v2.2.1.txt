@@ -1,0 +1,15 @@
+BoliKhata v2.2.1 fixes
+
+1. Removed duplicate Telugu alias key for రమేష్; normalizeCustomerName maps Telugu spellings to the canonical ledger name Ramesh.
+2. Added Telugu balance-query parsing for phrases such as: రమేష్ బాలన్స్ ఎంత?
+3. Voice input now automatically interprets the final recognized speech when the speaker pauses; the user no longer needs to tap “Review spoken entry”.
+4. Balance replies are spoken in Telugu when Telugu is selected, and a matching installed browser speech voice is preferred.
+5. Added a regression test for the Telugu balance question.
+
+Run locally:
+  npm install
+  npm test
+  npm run build
+  npm run dev
+
+Speech recognition and speech synthesis depend on browser/OS support. Use Chrome with microphone permission enabled. For Telugu audio, install/enable a Telugu text-to-speech voice in the operating system/browser. If automatic audio is blocked, use the visible “Speak balance” button.
